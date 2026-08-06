@@ -1,7 +1,7 @@
-# AI Ticket Assistant | Watch it Live -> https://ai-ticket-assistant-1-75os.onrender.com/
+# AI Ticket Assistant 
 
 An event-driven, AI-powered support ticket management system. Tickets are automatically triaged, prioritized, and routed to the best-matched support engineer using an asynchronous processing pipeline — with zero manual intervention required for the initial assignment.
-
+Watch it Live -> https://ai-ticket-assistant-1-75os.onrender.com/
 ## Why this exists
 
 Manual ticket triage doesn't scale: someone has to read every incoming ticket, judge its urgency, figure out which engineer has the right skills, and assign it — all before actual resolution work even starts. This project automates that entire triage layer using an LLM-driven pipeline, so support engineers spend their time solving problems instead of sorting them.
